@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios Múltiples García | Mantenimiento Residencial, Comercial, Condominios y Centros de Cuido en Costa Rica</title>
+  <meta name="description" content="Servicios Múltiples García en San José, Costa Rica: instalaciones eléctricas, fontanería, remodelación, soldadura, portones eléctricos, aire acondicionado, jardinería y rotulación. Atención a hogares, condominios, empresas y asilos de ancianos con facturación electrónica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f2a44;
+      --primary-light: #1a3f63;
+      --accent: #e67e22;
+      --accent-hover: #cf6d17;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe5d;
+      --facebook: #1877f2;
+      --facebook-dark: #1464cc;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(15, 42, 68, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: #091b2c;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .topbar a {
+      color: #f8fafc;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.2s;
+    }
+
+    .topbar a:hover {
+      opacity: 0.85;
+    }
+
+    /* Header / Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 74px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 10px rgba(15, 42, 68, 0.2);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.08rem;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav a {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--whatsapp);
+      color: #fff !important;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28);
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f2a44 0%, #173c5e 60%, #1f4e78 100%);
+      color: #fff;
+      padding: 76px 0 84px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      color: #f8fafc;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 span {
+      color: #fbbf24;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #e2e8f0;
+      margin-bottom: 28px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    .hero-trust div {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 28px;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      margin-bottom: 20px;
+    }
+
+    .hero-card li {
+      font-size: 0.94rem;
+      color: #f1f5f9;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .hero-card li span.check {
+      color: #4ade80;
+      font-weight: 800;
+    }
+
+    /* Sections */
+    section {
+      padding: 74px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: #cbd5e1;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+      margin-bottom: 16px;
+    }
+
+    .service-card h3 {
+      font-size: 1.12rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .service-link:hover {
+      color: var(--accent);
+    }
+
+    /* B2B / Condominios, Empresas y Centros de Cuido Section */
+    .b2b-section {
+      background: linear-gradient(135deg, #0f2a44 0%, #163859 100%);
+      color: #fff;
+    }
+
+    .b2b-wrapper {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .b2b-badge {
+      display: inline-block;
+      background: rgba(230, 126, 34, 0.2);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fbbf24;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .b2b-wrapper h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .b2b-wrapper p {
+      color: #e2e8f0;
+      font-size: 1.02rem;
+      margin-bottom: 22px;
+    }
+
+    .b2b-benefits {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .b2b-benefits li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.96rem;
+      color: #f8fafc;
+    }
+
+    .b2b-benefits li strong {
+      color: #fbbf24;
+    }
+
+    .b2b-box {
+      background: #ffffff;
+      color: var(--text);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.22);
+    }
+
+    .b2b-box h3 {
+      color: var(--primary);
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .b2b-box p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .b2b-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .b2b-tags span {
+      background: #f1f5f9;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    /* Why Us */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .benefit-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .benefit-item h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .benefit-item p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Contact & Quote Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-info-card h3 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-info-card > p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 22px;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .info-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .info-row strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .info-row span, .info-row a {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .fb-card {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 10px;
+    }
+
+    .fb-card strong {
+      display: block;
+      color: #1e3a8a;
+      margin-bottom: 6px;
+      font-size: 0.96rem;
+    }
+
+    .fb-card p {
+      font-size: 0.88rem;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    .btn-facebook {
+      background: var(--facebook);
+      color: #fff;
+      width: 100%;
+    }
+
+    .btn-facebook:hover {
+      background: var(--facebook-dark);
+    }
+
+    .quote-form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .quote-form-card h3 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+
+    .quote-form-card > p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 22px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text);
+      background: #fff;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    /* Footer */
+    footer {
+      background: #091b2c;
+      color: #cbd5e1;
+      padding: 46px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 30px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand h4 {
+      color: #fff;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      max-width: 380px;
+    }
+
+    .footer-col h5 {
+      color: #fff;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 999;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.38);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .whatsapp-float:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .b2b-wrapper,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>📍 San Juan de Tibás, San José · Cobertura en toda la GAM, Costa Rica</div>
+      <div class="topbar-links">
+        <a href="tel:+50671495787">📞 7149-5787</a>
+        <a href="mailto:garcia907717@gmail.com">✉️ garcia907717@gmail.com</a>
+        <a href="https://www.facebook.com/share/1DcFZFcsU5/" target="_blank" rel="noopener noreferrer">📘 Facebook Oficial</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-logo">SMG</div>
+        <div class="brand-text">
+          <strong>Servicios Múltiples García</strong>
+          <span>Soluciones técnicas integrales en Costa Rica</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#condominios-empresas">Condominios, Empresas y Centros de Cuido</a></li>
+          <li><a href="#ventajas">¿Por qué elegirnos?</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/50671495787?text=Hola%20Servicios%20M%C3%BAltiples%20Garc%C3%ADa,%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="nav-cta">
+        💬 Cotizar por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">✅ Facturación Electrónica · Hogares, Condominios, Empresas y Centros de Cuido</div>
+        <h1>Un solo aliado técnico para <span>todas las soluciones</span> de su hogar, condominio, empresa o centro de cuido</h1>
+        <p>En <strong>Servicios Múltiples García</strong> brindamos instalaciones eléctricas, fontanería, remodelación, estructuras metálicas, portones eléctricos, aire acondicionado, jardinería y rotulación en San José y toda la Gran Área Metropolitana.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/50671495787?text=Hola%20Servicios%20M%C3%BAltiples%20Garc%C3%ADa,%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            💬 Escribir al WhatsApp 7149-5787
+          </a>
+          <a href="#condominios-empresas" class="btn btn-accent">
+            🏢 Condominios, Empresas y Centros de Cuido
+          </a>
+          <a href="https://www.facebook.com/share/1DcFZFcsU5/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            📘 Ver trabajos en Facebook
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div>✔ Atención en Tibás, San José y GAM</div>
+          <div>✔ Comprobantes electrónicos autorizados</div>
+          <div>✔ Respuesta rápida y directa</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Especialidades en un solo lugar</h3>
+        <ul>
+          <li><span class="check">✓</span> Instalaciones eléctricas y reparación de averías</li>
+          <li><span class="check">✓</span> Fontanería residencial, comercial e hidráulica</li>
+          <li><span class="check">✓</span> Remodelación general y acabados modernos</li>
+          <li><span class="check">✓</span> Estructuras metálicas, soldadura y portones eléctricos</li>
+          <li><span class="check">✓</span> Refrigeración comercial y aire acondicionado</li>
+          <li><span class="check">✓</span> Jardinería, mantenimiento de zonas verdes y rotulación</li>
+        </ul>
+        <a href="#cotizar" class="btn btn-outline-light" style="width: 100%;">Solicitar visita o cotización →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros Servicios</span>
+        <h2>Soluciones técnicas completas y garantizadas</h2>
+        <p>Cubrimos desde instalaciones nuevas y remodelaciones hasta mantenimiento preventivo y correctivo para viviendas, locales comerciales, oficinas, condominios y centros de cuido.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div>
+            <div class="service-icon">⚡</div>
+            <h3>Electricidad e Instalaciones Eléctricas</h3>
+            <p>Instalaciones eléctricas residenciales y comerciales, cableado estructurado, tableros de breakers, acometidas, iluminación LED, tomacorrientes y diagnóstico de fallas.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20trabajo%20de%20electricidad%20o%20instalaci%C3%B3n%20el%C3%A9ctrica." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar electricidad →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🔧</div>
+            <h3>Fontanería</h3>
+            <p>Reparación de fugas, instalación de tuberías de agua potable y drenajes, grifería, sanitarios, lavamanos, bombas de agua y mantenimiento preventivo.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20servicio%20de%20fontaner%C3%ADa." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar fontanería →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🏠</div>
+            <h3>Remodelación General</h3>
+            <p>Renovación de baños, cocinas y locales comerciales, colocación de revestimientos y láminas PVC tipo mármol, pintura, divisiones livianas y mejoras generales.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20proyecto%20de%20remodelaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar remodelación →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🔥</div>
+            <h3>Estructuras Metálicas y Soldadura</h3>
+            <p>Fabricación, refuerzo y reparación de estructuras metálicas, verjas de seguridad, techos, barandas, soportes industriales y trabajos de soldadura a la medida.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20trabajo%20de%20soldadura%20o%20estructura%20met%C3%A1lica." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar soldadura →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🚪</div>
+            <h3>Portones Eléctricos e Inteligentes</h3>
+            <p>Instalación, automatización y mantenimiento de portones corredizos, abatibles y arrollables, motores, controles remotos, sensores y apertura inteligente.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20port%C3%B3n%20el%C3%A9ctrico%20o%20mantenimiento." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar portones →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">❄️</div>
+            <h3>Refrigeración Comercial y Aire Acondicionado</h3>
+            <p>Mantenimiento preventivo, limpieza profunda, diagnóstico y reparación de equipos de aire acondicionado residencial/comercial y cámaras o equipos de refrigeración.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20aire%20acondicionado%20o%20refrigeraci%C3%B3n." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar A/C y refrigeración →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🌿</div>
+            <h3>Jardinería y Zonas Verdes</h3>
+            <p>Chapea, poda de árboles y arbustos, limpieza de lotes y mantenimiento periódico de áreas verdes para residencias, condominios, centros de cuido y plazas comerciales.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20mantenimiento%20de%20jardiner%C3%ADa%20o%20zonas%20verdes." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar jardinería →</a>
+        </div>
+
+        <div class="service-card">
+          <div>
+            <div class="service-icon">🪧</div>
+            <h3>Rotulación Comercial</h3>
+            <p>Fabricación, montaje, iluminación y mantenimiento de rótulos exteriores e interiores para negocios, oficinas, plazas comerciales y señalización corporativa.</p>
+          </div>
+          <a href="https://wa.me/50671495787?text=Hola,%20me%20interesa%20cotizar%20un%20servicio%20de%20rotulaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="service-link">Cotizar rotulación →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Condominios, Empresas y Asilos de Ancianos -->
+  <section id="condominios-empresas" class="b2b-section">
+    <div class="container b2b-wrapper">
+      <div>
+        <span class="b2b-badge">🏢 Alianza para Administradores, Empresas y Centros de Cuido</span>
+        <h2>Un solo proveedor integral para el mantenimiento de su condominio, empresa o centro de cuido</h2>
+        <p>Sabemos que coordinar distintos contratistas para cada falla consume tiempo administrativo y retrasa las soluciones. En <strong>Servicios Múltiples García</strong> centralizamos el mantenimiento preventivo y correctivo de áreas comunes, instalaciones, locales comerciales, oficinas y bodegas en un único aliado técnico.</p>
+        <ul class="b2b-benefits">
+          <li><span>✅</span> <div><strong>Un único punto de contacto:</strong> Resuelva electricidad, fontanería, portones eléctricos, soldadura, A/C, jardinería y rotulación con un solo proveedor.</div></li>
+          <li><span>✅</span> <div><strong>Facturación electrónica formal:</strong> Inscritos ante el Ministerio de Hacienda de Costa Rica para respaldar cada servicio administrativo y contable.</div></li>
+          <li><span>✅</span> <div><strong>Atención ordenada y adaptada a su espacio:</strong> Planes por demanda o mantenimiento programado con orden, seguridad y respeto en condominios, empresas y asilos de ancianos o centros de cuido.</div></li>
+        </ul>
+        <a href="https://wa.me/50671495787?text=Hola%20Servicios%20M%C3%BAltiples%20Garc%C3%ADa,%20soy%20administrador(a)%20de%20un%20condominio,%20empresa%20o%20centro%20de%20cuido%20y%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20como%20proveedor%20integral." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          💬 Contactar como Administrador / Empresa
+        </a>
+      </div>
+
+      <div class="b2b-box">
+        <h3>¿Administra un condominio, empresa, plaza comercial o asilo de ancianos?</h3>
+        <p>Incorpore a <strong>Servicios Múltiples García</strong> en su cartera de proveedores aprobados para atención ágil y confiable en San José y toda la GAM.</p>
+        <div class="b2b-tags">
+          <span>Condominios</span>
+          <span>Empresas</span>
+          <span>Asilos de Ancianos y Centros de Cuido</span>
+          <span>Plazas Comerciales</span>
+          <span>Oficinas</span>
+          <span>Locales y Bodegas</span>
+        </div>
+        <a href="#cotizar" class="btn btn-accent" style="width: 100%;">Solicitar propuesta para institución / empresa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="ventajas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Compromiso y Respaldo</span>
+        <h2>¿Por qué trabajar con Servicios Múltiples García?</h2>
+        <p>Combinamos capacidad técnica multidisciplinaria con formalidad administrativa para darle tranquilidad en cada proyecto.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <h3>🧾 Facturación Electrónica</h3>
+          <p>Emitimos factura electrónica válida ante el Ministerio de Hacienda para clientes particulares, profesionales, condominios, empresas y centros de cuido.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>🛠️ Solución Multidisciplinaria</h3>
+          <p>Si una remodelación o mantenimiento requiere electricidad, fontanería y soldadura, lo resolvemos de forma coordinada sin intermediarios.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>📍 Cobertura en San José y GAM</h3>
+          <p>Base operativa en San Juan de Tibás con desplazamiento rápido hacia San José, Moravia, Heredia, Alajuela, Escazú, Curridabat y alrededores.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>🤝 Trato Directo y Transparente</h3>
+          <p>Diagnóstico claro, recomendaciones honestas sobre materiales y comunicación directa por WhatsApp o teléfono desde el primer contacto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quote -->
+  <section id="contacto" style="background: #f1f5f9;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto Directo</span>
+        <h2>Solicite su cotización o agende una visita técnica</h2>
+        <p>Escríbanos directamente por WhatsApp, llámenos o envíe los detalles de su proyecto en el formulario.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Información de Contacto</h3>
+          <p>Atendemos consultas para hogares, administraciones de condominios, empresas, asilos de ancianos, centros de cuido y locales comerciales.</p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-badge">📞</div>
+              <div>
+                <strong>Teléfono y WhatsApp</strong>
+                <a href="https://wa.me/50671495787" target="_blank" rel="noopener noreferrer">+506 7149-5787</a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge">✉️</div>
+              <div>
+                <strong>Correo Comercial</strong>
+                <a href="mailto:garcia907717@gmail.com">garcia907717@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge">📍</div>
+              <div>
+                <strong>Ubicación y Cobertura</strong>
+                <span>San Juan de Tibás, San José · Cobertura en toda la GAM, Costa Rica</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="fb-card">
+            <strong>📘 Síganos en Facebook</strong>
+            <p>Vea fotografías de trabajos realizados, instalaciones, remodelaciones y novedades de Servicios Múltiples García.</p>
+            <a href="https://www.facebook.com/share/1DcFZFcsU5/" target="_blank" rel="noopener noreferrer" class="btn btn-facebook">
+              Visitar página de Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="quote-form-card" id="cotizar">
+          <h3>Formulario de Cotización Rápida</h3>
+          <p>Complete estos datos y se abrirá su mensaje listo en WhatsApp para atenderle de inmediato.</p>
+
+          <form id="whatsappForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre o Empresa / Condominio / Centro *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Carlos Méndez / Condominio Los Robles" required />
+              </div>
+              <div class="form-group">
+                <label for="tipoCliente">Tipo de cliente *</label>
+                <select id="tipoCliente" name="tipoCliente" required>
+                  <option value="Residencial / Hogar">Residencial / Hogar</option>
+                  <option value="Condominio / Administración">Condominio / Administración</option>
+                  <option value="Empresa / Local Comercial">Empresa / Local Comercial</option>
+                  <option value="Asilo de Ancianos / Centro de Cuido">Asilo de Ancianos / Centro de Cuido</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="servicio">Servicio requerido *</label>
+                <select id="servicio" name="servicio" required>
+                  <option value="Electricidad e Instalaciones Eléctricas">Electricidad e Instalaciones Eléctricas</option>
+                  <option value="Fontanería">Fontanería</option>
+                  <option value="Remodelación General">Remodelación General</option>
+                  <option value="Estructuras Metálicas y Soldadura">Estructuras Metálicas y Soldadura</option>
+                  <option value="Portones Eléctricos e Inteligentes">Portones Eléctricos e Inteligentes</option>
+                  <option value="Refrigeración Comercial y Aire Acondicionado">Refrigeración Comercial y Aire Acondicionado</option>
+                  <option value="Jardinería y Zonas Verdes">Jardinería y Zonas Verdes</option>
+                  <option value="Rotulación Comercial">Rotulación Comercial</option>
+                  <option value="Mantenimiento Integral (Varios servicios)">Mantenimiento Integral (Varios servicios)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="ubicacion">Cantón o Distrito *</label>
+                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej. Tibás, Moravia, Escazú, Heredia..." required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="detalle">Detalle del trabajo o necesidad *</label>
+              <textarea id="detalle" name="detalle" placeholder="Cuéntenos brevemente qué necesita instalar, reparar o mantener..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+              💬 Enviar solicitud por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>Servicios Múltiples García</h4>
+          <p>Soluciones técnicas integrales en electricidad, fontanería, remodelación, soldadura, portones eléctricos, refrigeración, jardinería y rotulación para hogares, condominios, empresas y centros de cuido en Costa Rica.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Enlaces Rápidos</h5>
+          <ul>
+            <li><a href="#servicios">Nuestros Servicios</a></li>
+            <li><a href="#condominios-empresas">Condominios, Empresas y Centros de Cuido</a></li>
+            <li><a href="#ventajas">¿Por qué elegirnos?</a></li>
+            <li><a href="#cotizar">Solicitar Cotización</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contacto Oficial</h5>
+          <ul>
+            <li><a href="https://wa.me/50671495787" target="_blank" rel="noopener noreferrer">WhatsApp: +506 7149-5787</a></li>
+            <li><a href="mailto:garcia907717@gmail.com">garcia907717@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/share/1DcFZFcsU5/" target="_blank" rel="noopener noreferrer">Facebook Oficial</a></li>
+            <li>San Juan de Tibás, San José, Costa Rica</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Servicios Múltiples García. Todos los derechos reservados.</div>
+        <div>Facturación Electrónica Disponible · Costa Rica</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/50671495787?text=Hola%20Servicios%20M%C3%BAltiples%20Garc%C3%ADa,%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+    💬 WhatsApp 7149-5787
+  </a>
+
+  <script>
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const tipoCliente = document.getElementById('tipoCliente').value;
+      const servicio = document.getElementById('servicio').value;
+      const ubicacion = document.getElementById('ubicacion').value.trim();
+      const detalle = document.getElementById('detalle').value.trim();
+
+      const mensaje =
+        `Hola Servicios Múltiples García, solicito una cotización:
+
+` +
+        `• *Nombre / Entidad:* ${nombre}
+` +
+        `• *Tipo de cliente:* ${tipoCliente}
+` +
+        `• *Servicio:* ${servicio}
+` +
+        `• *Ubicación:* ${ubicacion}
+` +
+        `• *Detalle:* ${detalle}`;
+
+      const url = `https://wa.me/50671495787?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
